@@ -1,17 +1,10 @@
 # HTML & CSS
 
-[Home](../README.md)
+[Home](../README.md) · [Index](README.md)
 
-웹 문서 구조와 스타일을 정리합니다.
+학습 자료
 
-| English | 日本語 | 설명 |
-|---|---|---|
-| Semantic HTML | セマンティックHTML | 의미 있는 문서 구조 |
-| Box Model | ボックスモデル | content, padding, border, margin |
-| Flexbox | フレックスボックス | 1차원 배치 |
-| Grid | グリッド | 2차원 배치 |
-| Media Query | メディアクエリ | 반응형 스타일 |
-
-```css
-.container { display: flex; gap: 1rem; align-items: center; }
-```
+- [개념](concepts.md)
+- [문법](syntax.md)
+- [실전 예제](examples.md)
+- [오류 해결](troubleshooting.md)
